@@ -1,0 +1,36 @@
+{
+  "name": "agentic-rag-system",
+  "version": "1.0.0",
+  "description": "Multi-Source Agentic RAG System powered by Google Gemini, LangGraph, and LangSmith",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node src/cli.js",
+    "benchmark": "node eval/benchmark.js"
+  },
+  "keywords": [
+    "rag",
+    "agentic-rag",
+    "langgraph",
+    "gemini",
+    "hybrid-search",
+    "bm25",
+    "langsmith"
+  ],
+  "dependencies": {
+    "@langchain/core": "^0.3.38",
+    "@langchain/google-genai": "^0.1.8",
+    "@langchain/langgraph": "^0.2.45",
+    "@tavily/core": "^1.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "mathjs": "^14.2.1",
+    "multer": "^1.4.5-lts.1",
+    "pdf-parse": "^1.1.1",
+    "wink-bm25-text-search": "^3.0.1",
+    "wink-nlp-utils": "^2.0.1",
+    "yahoo-finance2": "^2.13.3"
+  }
+}
